@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>アクセサリーと鑑定の一覧</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 16px 14px 48px; background: #fff7fb; color: #333;
+         font-family: "Hiragino Maru Gothic ProN", "Hiragino Sans", sans-serif;
+         font-size: 19px; line-height: 1.55; }
+  h1 { font-size: 27px; text-align: center; margin: 10px 0 2px; color: #c2437e; }
+  .updated { text-align: center; color: #999; font-size: 15px; margin-bottom: 14px; }
+  .filters { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-bottom: 18px; }
+  .filters button { font-size: 17px; padding: 9px 16px; border-radius: 999px; border: 2px solid #f0b8d2;
+                     background: #fff; color: #c2437e; cursor: pointer; }
+  .filters button.on { background: #f06ba8; border-color: #f06ba8; color: #fff; }
+  h2 { font-size: 23px; margin: 26px 0 12px; padding: 8px 14px; border-radius: 12px; color: #fff; }
+  h2.acc-h { background: #f06ba8; }
+  h2.app-h { background: #5b8def; }
+  h3.wave { font-size: 19px; margin: 18px 0 8px; color: #5b8def; }
+  .card { background: #fff; border-radius: 18px; padding: 16px 18px; margin-bottom: 12px;
+           box-shadow: 0 2px 10px rgba(200, 120, 160, .15); }
+  .name { font-size: 24px; font-weight: bold; margin-bottom: 6px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+  .badge { font-size: 15px; padding: 3px 11px; border-radius: 999px; font-weight: bold; }
+  .b-paid { background: #d9f2e2; color: #1e7d46; }
+  .b-unpaid { background: #ffe3c2; color: #b35c00; }
+  .b-unknown { background: #eee; color: #777; }
+  .b-doc { background: #d6ecff; color: #1c5fa8; }
+  .b-date { background: #ffd9e8; color: #b02a63; }
+  .b-money { background: #f3e8ff; color: #6b3fa0; }
+  .item { font-size: 19px; }
+  .meta { color: #666; font-size: 16.5px; margin-top: 4px; }
+  .note { color: #888; font-size: 15.5px; margin-top: 4px; }
+  .foot { text-align: center; color: #bbb; font-size: 14px; margin-top: 30px; }
+</style>
+</head>
+<body>
+<h1>🩷 アクセサリーと鑑定の一覧</h1>
+<div class="updated">2026年11月29日 更新</div>
+<div class="filters">
+  <button class="on" onclick="flt('all', this)">全部</button>
+  <button onclick="flt('acc', this)">アクセサリー</button>
+  <button onclick="flt('app', this)">鑑定</button>
+  <button onclick="flt('unpaid', this)">未入金だけ</button>
+</div>
+<h2 class="acc-h" id="acc-h">💍 アクセサリー</h2>
+<div id="acc-list">
+<div class="card acc" data-kind="acc"><div class="name">土肥麻希子ちゃん</div><div class="badges"><span class="badge b-paid">入金済み</span><span class="badge b-date">納品 12月21日</span></div><div class="item">ネックレス</div><div class="note">中村くんからのクリスマスプレゼント。中村くんと来訪。制作は12/13までに開始</div></div>
+<div class="card acc" data-kind="acc" data-unpaid="1"><div class="name">高尾一美さん</div><div class="badges"><span class="badge b-unpaid">未入金</span><span class="badge b-money">¥5,500</span></div><div class="item">白珠ブレスレット 963Hz（8mm・手首16cm）</div><div class="meta">納品：来年の見立て　申込：11月22日</div><div class="note">ひんみさんグループ</div></div>
+<div class="card acc" data-kind="acc" data-unpaid="1"><div class="name">大石富美子さん</div><div class="badges"><span class="badge b-unpaid">未入金</span><span class="badge b-money">¥5,500</span></div><div class="item">白珠ブレスレット 963Hz（8mm・手首16cm）</div><div class="meta">納品：来年の見立て　申込：11月22日</div></div>
+<div class="card acc" data-kind="acc" data-unpaid="1"><div class="name">佐久間二美さん</div><div class="badges"><span class="badge b-unpaid">未入金</span><span class="badge b-money">¥5,500</span></div><div class="item">白珠ブレスレット 963Hz（8mm・手首15cm）</div><div class="meta">納品：来年の見立て　申込：11月22日</div></div>
+<div class="card acc" data-kind="acc" data-unpaid="1"><div class="name">川野理江さん</div><div class="badges"><span class="badge b-unpaid">未入金</span><span class="badge b-money">¥5,500</span></div><div class="item">白珠ブレスレット 963Hz（8mm・手首15cm）</div><div class="meta">納品：来年の見立て　申込：11月22日</div><div class="note">12/22セッションのかわのりえさんと同一人物（2026-11-29本人確認）</div></div>
+<div class="card acc" data-kind="acc"><div class="name">横森和美さん</div><div class="badges"><span class="badge b-unknown">入金？</span><span class="badge b-money">¥5,500</span></div><div class="item">白珠ブレスレット 963Hz（大玉・手首16cm）</div><div class="meta">納品：来年の見立て</div><div class="note">川野理江（かわのりえ）さん紹介。追加5件目</div></div>
+<div class="card acc" data-kind="acc"><div class="name">泉早苗さん</div><div class="badges"><span class="badge b-unknown">入金？</span></div><div class="item">別作品（白珠ではない）</div><div class="meta">納品：2027年4月・大分で手渡し　申込：11月24日 ごろ</div><div class="note">構想中。検証隊の仲間</div></div>
+</div>
+<h2 class="app-h" id="app-h">🔮 鑑定</h2>
+<div id="app-list">
+<h3 class="wave">第1陣</h3><div class="card app" data-kind="app"><div class="name">西谷今日子さん</div><div class="badges"><span class="badge b-paid">入金済み</span><span class="badge b-doc">鑑定書できた</span><span class="badge b-date">報告 11月30日 20:00</span></div><div class="meta">Zoom案内：送信済</div><div class="note">入金確認済み（2026-11-29夜・本人確認）</div></div><div class="card app" data-kind="app"><div class="name">矢八良子さん</div><div class="badges"><span class="badge b-paid">入金済み</span><span class="badge b-doc">鑑定書できた</span><span class="badge b-date">報告 12月1日 15:00</span></div><div class="meta">Zoom案内：送信済</div><div class="note">関西の方。お代は頂いている（2026-11-29）</div></div><div class="card app" data-kind="app" data-unpaid="1"><div class="name">田中香代子さん</div><div class="badges"><span class="badge b-unpaid">未入金</span><span class="badge b-doc">鑑定書できた</span><span class="badge b-date">報告 12月15日 20:00</span></div><div class="meta">Zoom案内：作成済</div><div class="note">目を通す日は12/12。お代はまだ（2026-11-29）</div></div><div class="card app" data-kind="app" data-unpaid="1"><div class="name">秋永正人さん</div><div class="badges"><span class="badge b-unpaid">未入金</span><span class="badge b-unknown">鑑定書 ？（書類未受領）</span><span class="badge b-date">報告 12月18日 16:00</span></div><div class="meta">Zoom案内：送信済</div><div class="note">お代はまだ（2026-11-29）。案内は送信済み</div></div><h3 class="wave">第2陣</h3><div class="card app" data-kind="app"><div class="name">渡邊雅史さん</div><div class="badges"><span class="badge b-unknown">入金？</span><span class="badge b-unknown">鑑定書まだ</span></div><div class="meta">報告：未定（12月後半〜）　申込：11月8日</div><div class="note">渡邊陽南さん紹介</div></div><div class="card app" data-kind="app"><div class="name">鈴木梓以來さん</div><div class="badges"><span class="badge b-unknown">入金？</span><span class="badge b-unknown">鑑定書まだ</span></div><div class="meta">報告：未定（12月後半〜）　申込：11月6日</div><div class="note">渡邊陽南さん紹介</div></div><div class="card app" data-kind="app"><div class="name">諸江香代さん</div><div class="badges"><span class="badge b-unknown">入金？</span><span class="badge b-unknown">鑑定書まだ</span></div><div class="meta">報告：未定（12月後半〜）　申込：11月3日</div><div class="note">遠藤りえさん紹介</div></div><div class="card app" data-kind="app"><div class="name">坂入心深さん</div><div class="badges"><span class="badge b-unknown">入金？</span><span class="badge b-unknown">鑑定書まだ</span></div><div class="meta">報告：2027年1月2週目ごろ　申込：11月22日</div><div class="note">水上直美さん紹介。赤ちゃん（2027-01-25帝王切開予定）</div></div><h3 class="wave">第3陣</h3><div class="card app" data-kind="app"><div class="name">長田智子さん</div><div class="badges"><span class="badge b-unknown">入金？</span><span class="badge b-doc">鑑定書できた</span></div><div class="meta">報告：未定　申込：11月22日</div><div class="note">ふみちゃん紹介（医大マルシェ受付）</div></div><div class="card app" data-kind="app"><div class="name">堀内博子さん</div><div class="badges"><span class="badge b-unknown">入金？</span><span class="badge b-doc">鑑定書できた</span></div><div class="meta">報告：未定　申込：11月22日</div><div class="note">ふみちゃん紹介（医大マルシェ受付）</div></div><div class="card app" data-kind="app"><div class="name">三井三起子さん</div><div class="badges"><span class="badge b-unknown">入金？</span><span class="badge b-doc">鑑定書できた</span></div><div class="meta">報告：未定　申込：11月22日</div><div class="note">じゅんちゃん紹介（マルシェ受付）</div></div><div class="card app" data-kind="app"><div class="name">新井雅子さん</div><div class="badges"><span class="badge b-unknown">入金？</span><span class="badge b-doc">鑑定書できた</span></div><div class="meta">報告：未定　申込：11月22日</div><div class="note">京子紹介グループ</div></div><div class="card app" data-kind="app"><div class="name">新井ひかりさん</div><div class="badges"><span class="badge b-unknown">入金？</span><span class="badge b-doc">鑑定書できた</span></div><div class="meta">報告：未定　申込：11月22日</div><div class="note">新井雅子さんの娘</div></div>
+</div>
+<div class="foot">終わった分は消えます。追加・変更はMUSEに一言どうぞ。</div>
+<script>
+function flt(kind, btn) {
+  document.querySelectorAll('.filters button').forEach(b => b.classList.remove('on'));
+  btn.classList.add('on');
+  document.querySelectorAll('.card').forEach(c => {
+    let show = kind === 'all' || c.dataset.kind === kind ||
+               (kind === 'unpaid' && c.dataset.unpaid === '1');
+    c.style.display = show ? '' : 'none';
+  });
+  document.querySelectorAll('.wave').forEach(w => {
+    let n = w.nextElementSibling, any = false;
+    while (n && !n.classList.contains('wave')) {
+      if (n.style.display !== 'none') any = true;
+      n = n.nextElementSibling;
+    }
+    w.style.display = any ? '' : 'none';
+  });
+  const accAny = [...document.querySelectorAll('#acc-list .card')].some(c => c.style.display !== 'none');
+  const appAny = [...document.querySelectorAll('#app-list .card')].some(c => c.style.display !== 'none');
+  document.getElementById('acc-h').style.display = accAny ? '' : 'none';
+  document.getElementById('app-h').style.display = appAny ? '' : 'none';
+}
+</script>
+</body>
+</html>
